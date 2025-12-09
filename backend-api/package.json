@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "install": "^0.13.0",
+    "mysql2": "^3.15.3",
+    "nodemon": "^3.1.11",
+    "npm": "^11.6.4",
+    "sequelize": "^6.37.7"
+  },
+  "name": "backend-api",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon src/server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
